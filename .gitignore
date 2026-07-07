@@ -1,0 +1,7 @@
+*.csv
+*.pdf
+bumble_session/
+bumble_session_new/
+wyciete_profile/
+pobrane_zdjecia/
+__pycache__/
